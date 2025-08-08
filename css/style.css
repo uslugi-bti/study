@@ -1,0 +1,554 @@
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+}
+
+*,
+*:before,
+*:after {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+:focus,
+:active {
+  outline: none;
+}
+
+a:focus,
+a:active {
+  outline: none;
+}
+
+nav,
+footer,
+header,
+aside {
+  display: block;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-size: 100%;
+  line-height: 1.2;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  -ms-text-size-adjust: 100%;
+  -moz-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+input,
+button,
+textarea {
+  font-family: inherit;
+}
+
+input::-ms-clear {
+  display: none;
+}
+
+select {
+  cursor: pointer;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+button::-moz-focus-inner {
+  padding: 0;
+  border: 0;
+}
+
+a,
+a:visited {
+  text-decoration: none;
+}
+
+ul,
+li {
+  list-style: none;
+}
+
+img {
+  vertical-align: top;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: 400;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.lock {
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1024px;
+  padding: 0px 20px;
+  margin: 0 auto;
+}
+
+.wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+
+form .form-wrapper {
+  display: -ms-grid;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 6px 30px;
+  margin: 0px 0px 40px 0px;
+}
+
+form .form-wrapper .form-group {
+  width: 100%;
+  -ms-grid-column-align: center;
+      justify-self: center;
+}
+
+form .form-wrapper .form-group input,
+form .form-wrapper .form-group select {
+  padding: 15px 14px;
+  outline: 1px solid #035D6A;
+  width: 100%;
+  border-radius: 5px;
+  font-size: 20px;
+  background-color: #F5F8FA;
+  color: #8D98AE;
+}
+
+form .form-wrapper .form-group input:focus::-webkit-input-placeholder, form .form-wrapper .form-group select:focus::-webkit-input-placeholder {
+  opacity: 0;
+}
+
+form .form-wrapper .form-group input:focus::-moz-placeholder, form .form-wrapper .form-group select:focus::-moz-placeholder {
+  opacity: 0;
+}
+
+form .form-wrapper .form-group input:focus:-ms-input-placeholder, form .form-wrapper .form-group select:focus:-ms-input-placeholder {
+  opacity: 0;
+}
+
+form .form-wrapper .form-group input:focus::-ms-input-placeholder, form .form-wrapper .form-group select:focus::-ms-input-placeholder {
+  opacity: 0;
+}
+
+form .form-wrapper .form-group input:focus::placeholder,
+form .form-wrapper .form-group select:focus::placeholder {
+  opacity: 0;
+}
+
+form .form-wrapper .form-group input::-webkit-input-placeholder, form .form-wrapper .form-group select::-webkit-input-placeholder {
+  color: #8D98AE;
+  -webkit-transition: all 0.3s ease 0s;
+  transition: all 0.3s ease 0s;
+}
+
+form .form-wrapper .form-group input::-moz-placeholder, form .form-wrapper .form-group select::-moz-placeholder {
+  color: #8D98AE;
+  -moz-transition: all 0.3s ease 0s;
+  transition: all 0.3s ease 0s;
+}
+
+form .form-wrapper .form-group input:-ms-input-placeholder, form .form-wrapper .form-group select:-ms-input-placeholder {
+  color: #8D98AE;
+  -ms-transition: all 0.3s ease 0s;
+  transition: all 0.3s ease 0s;
+}
+
+form .form-wrapper .form-group input::-ms-input-placeholder, form .form-wrapper .form-group select::-ms-input-placeholder {
+  color: #8D98AE;
+  -ms-transition: all 0.3s ease 0s;
+  transition: all 0.3s ease 0s;
+}
+
+form .form-wrapper .form-group input::placeholder,
+form .form-wrapper .form-group select::placeholder {
+  color: #8D98AE;
+  -webkit-transition: all 0.3s ease 0s;
+  transition: all 0.3s ease 0s;
+}
+
+form .form-group {
+  text-align: center;
+}
+
+form .form-group button {
+  font-size: 24px;
+  color: #ffffff;
+  padding: 27px 130px;
+  border-radius: 9999px;
+  font-weight: 800;
+  background-color: #6F00FF;
+}
+
+.header {
+  margin: 30px 0px 0px 0px;
+  background-color: #131628;
+}
+
+.header__body {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  padding: 31px 0px;
+}
+
+.header__logo {
+  height: 100%;
+  height: 20px;
+  -webkit-box-flex: 0;
+      -ms-flex: 0 0 50%;
+          flex: 0 0 50%;
+  position: relative;
+}
+
+.header__logo img {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  -webkit-transform: translate(0, -50%);
+      -ms-transform: translate(0, -50%);
+          transform: translate(0, -50%);
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+  -o-object-position: left center;
+     object-position: left center;
+}
+
+main {
+  -webkit-box-flex: 1;
+      -ms-flex: 1 1 auto;
+          flex: 1 1 auto;
+}
+
+.programs {
+  padding: 19px 0px 40px 0px;
+  background-color: #ffffff;
+}
+
+.programs__title {
+  margin: 0px 0px 19px 0px;
+}
+
+.programs__title h1 {
+  font-size: clamp(1.75rem, 0.9261rem + 4.1193vw, 3.5625rem);
+  font-weight: 800;
+  text-align: center;
+}
+
+.programs__body {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.programs__image img {
+  display: block;
+  width: 100%;
+}
+
+.form {
+  padding: 20px 0px 44px 0px;
+}
+
+.form__body {
+  max-width: 650px;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+
+.form__title {
+  margin: 0px 0px 40px 0px;
+  -ms-flex-item-align: start;
+      align-self: flex-start;
+}
+
+.form__title h2 {
+  font-size: 35px;
+  font-weight: 700;
+}
+
+.form__form {
+  margin: 0px 0px 30px 0px;
+  width: 100%;
+}
+
+.form__text {
+  padding: 0px 0px 0px 37px;
+  position: relative;
+}
+
+.form__text::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  -webkit-transform: translate(0, -50%);
+      -ms-transform: translate(0, -50%);
+          transform: translate(0, -50%);
+  width: 30px;
+  height: 30px;
+  background: url("../img/form/icons/01.png") center/contain no-repeat;
+}
+
+.form__text span {
+  font-size: 16px;
+}
+
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 0px 20px;
+  width: 100%;
+  height: 100vh;
+  z-index: 50;
+  background-color: rgba(0, 0, 0, 0.678);
+  overflow: auto;
+  -webkit-transition: all 0.3s ease 0s;
+  transition: all 0.3s ease 0s;
+  opacity: 0;
+  visibility: hidden;
+  -webkit-transform: translate(0, 50px);
+      -ms-transform: translate(0, 50px);
+          transform: translate(0, 50px);
+}
+
+.popup.open {
+  opacity: 1;
+  visibility: visible;
+  -webkit-transform: translate(0, 0);
+      -ms-transform: translate(0, 0);
+          transform: translate(0, 0);
+}
+
+.popup__body {
+  padding: 30px 0px;
+  min-height: 100vh;
+  max-width: 365px;
+  margin: 0 auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+
+.popup__wrapper {
+  background-color: #ffffff;
+}
+
+.popup__header {
+  padding: 20px 44px;
+  background-color: #6F00FF;
+  position: relative;
+}
+
+.popup__header span#close {
+  cursor: pointer;
+  position: absolute;
+  top: 8px;
+  right: 11px;
+  width: 22.44px;
+  height: 22.44px;
+  background: url("../img/popup/icons/01.png") center/contain no-repeat;
+}
+
+.popup__content {
+  padding: 20px;
+}
+
+.popup-header__title h1 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.popup-content__title {
+  margin: 0px 0px 15px 0px;
+}
+
+.popup-content__title h1 {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 800;
+  color: #000000;
+}
+
+.popup-content__img {
+  margin: 0px 0px 29px 0px;
+}
+
+.popup-content__img img {
+  display: block;
+  width: 100%;
+}
+
+.popup-content__form {
+  max-width: 262px;
+  margin: 0 auto;
+}
+
+.popup-content__form .form-wrapper {
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  margin: 0px 0px 30px 0px;
+}
+
+.popup-content__form .form-group button {
+  padding: 6px 15px;
+  width: 100%;
+}
+
+.form-content-form__title {
+  margin: 8px 0px 6px 0px;
+}
+
+.form-content-form__title h2 {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.footer {
+  padding: 40px 0px;
+  background-color: #6F00FF;
+}
+
+.footer__logo {
+  width: 216px;
+  height: 20px;
+  position: relative;
+  margin: 0px 0px 16px 0px;
+}
+
+.footer__logo img {
+  -webkit-filter: brightness(0) invert(1);
+          filter: brightness(0) invert(1);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -webkit-transform: translate(-50%, -50%);
+      -ms-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+
+.footer__link a {
+  font-size: 17px;
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+@media (max-width: 970px) {
+  .container {
+    max-width: 820px;
+  }
+}
+
+@media (max-width: 767px) {
+  .container {
+    max-width: none;
+  }
+
+  .header {
+    margin: 0;
+  }
+
+  .header__body {
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    padding: 10px 0px;
+  }
+
+  .header__logo {
+    -webkit-box-flex: 0;
+        -ms-flex: 0 0 100%;
+            flex: 0 0 100%;
+  }
+
+  .header__logo img {
+    left: 50%;
+    -webkit-transform: translate(-50%, -50%);
+        -ms-transform: translate(-50%, -50%);
+            transform: translate(-50%, -50%);
+    -o-object-position: center center;
+       object-position: center center;
+  }
+}
+
+@media (max-width: 650px) {
+  form .form-wrapper {
+    -ms-grid-columns: 1fr;
+    grid-template-columns: 1fr;
+  }
+
+  form .form-group button {
+    display: block;
+    padding: 27px 0px;
+    width: 100%;
+  }
+
+  .form__title {
+    -ms-flex-item-align: center;
+        -ms-grid-row-align: center;
+        align-self: center;
+    margin: 0px 0px 20px 0px;
+  }
+
+  .form__title h2 {
+    text-align: center;
+  }
+
+  .form__title h2 {
+    font-size: 24px;
+  }
+}
+
+.webp .form__text::before { background: url(../img/form/icons/01.webp) center/contain no-repeat; }
+
+.webp .popup__header span#close { background: url(../img/popup/icons/01.webp) center/contain no-repeat; }
