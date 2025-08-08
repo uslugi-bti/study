@@ -1,3 +1,5 @@
+@charset "UTF-8";
+
 * {
   padding: 0;
   margin: 0;
@@ -52,10 +54,15 @@ input::-ms-clear {
 }
 
 select {
-  cursor: pointer;
   -webkit-appearance: none;
   -moz-appearance: none;
   appearance: none;
+  padding-right: 30px;
+  /* место под стрелку */
+  background-image: url('data:image/svg+xml;utf8,<svg width="10" height="10" xmlns="http://www.w3.org/2000/svg"><path d="M0 0 L5 5 L10 0" stroke="gray" stroke-width="2" fill="none"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
 }
 
 button {
@@ -549,6 +556,6 @@ main {
   }
 }
 
-.webp .form__text::before { background: url(../img/form/icons/01.webp) center/contain no-repeat; }
+.webp .form__text::before{ background: url(../img/form/icons/01.webp) center/contain no-repeat; }
 
-.webp .popup__header span#close { background: url(../img/popup/icons/01.webp) center/contain no-repeat; }
+.webp .popup__header span#close{ background: url(../img/popup/icons/01.webp) center/contain no-repeat; }
